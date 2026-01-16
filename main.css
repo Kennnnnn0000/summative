@@ -8,7 +8,8 @@ header {background-color: darkgreen; color:white; padding:15px; display:flex; po
 header #logo {font-size: 20px; border:5px ridge white; padding:5px 15px; flex:1;text-align:center}
 header #slogan {color:aquamarine; font-size: 32; flex:2; text-align: center; margin:auto}
 header .menu {margin:auto; flex:1}
-header .menu a{margin:5px; text-decoration:none;}
+header .menu a:hover{background-color:darkblue;}
+header .menu a {margin:5px; text-decoration:none;}
 
 
 /*Content*/
