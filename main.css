@@ -17,27 +17,33 @@ header .menu a{margin:5px; text-decoration:none;}
 .conetnet h1 {color:red; text-align:center; margin-bottom: 30px}
 .content #main-image {width:100%; margin-bottom:50px}
 
+
 /*Schedule content*/
 
 .schedule h1 {color:red; text-align:center; margin-bottom: 30px;}
-.schedule {padding-top:80px;}
+.schedule {padding-top:100px;}
 .schedule table { margin:40px; border-collapse: collapse; width:95%}
 .schedule table tr td { border:1px solid black; padding:20px; text-align:center}
 .schedule table tr th { border:1px solid black; padding:20px; text-align:center; background-color: black; color:white}
-.schedule table:first-child {background-color: black; color:white}
+.schedule table tr th:first-child {background-color: black; color:white}
+
+
 
 /*Service content*/
 
 .service {padding-top:90px}
-.service .treatments {display:grid; grid-template-columns: repeat(12,ifr);margin-top:30px;gap:20px}
-
+.service h1 {margin:15px}
+.service p {margin:20px}
+.service .treatments {display:grid; grid-template-columns: repeat(12,1fr); margin-top:30px; gap:20px; margin:20px }
 .box1,.box2,.box3{grid-column:span 4;border:2px solid black; padding:15px}
+.box1 img,.box2 img,.box3 img {width:100%; height:auto}
+
 
 /*Reflection content*/
+
 .reflection {padding-top:100px; margin:0 30px}
 .reflection p{margin-bottom: 50px;}
 .reflection h3{color:red;margin-bottom: 15px;}
-
 
 
 
